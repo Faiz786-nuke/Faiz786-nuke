@@ -1,6 +1,6 @@
 # Hi, I'm Faishal
 
-I'm a third-year B.Tech student in Computer Science (Data Science) at Jamia Millia Islamia, New Delhi. I'm looking for software development internships.
+I'm a third-year B.Tech student in Computer Science (Data Science) at Jamia Millia Islamia, New Delhi. 
 
 ## Projects
 
